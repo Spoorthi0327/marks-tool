@@ -1,5 +1,9 @@
-"""Statistics for a list of marks."""
+"""statistics for a list  of marks"""
 def average(marks):
-   return sum(marks)/len(marks)
-def hightest (marks):
+   return sum(marks)
+def highest(marks):
    return max(marks)
+def lowest(marks):
+   return min(marks)
+def count(marks):
+   return len(marks)
